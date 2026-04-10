@@ -1,0 +1,6 @@
+@JayCafe.Api_HostAddress = http://localhost:5119
+
+GET {{JayCafe.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
